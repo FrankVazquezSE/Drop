@@ -1,0 +1,37 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+
+# Kotlin compiler files
+.kotlin/
+
+# Built apps
+**/build/
+/app/release/
+/app/debug/
+*.apk
+*.aab
+
+# Signing keys, passwords and service config
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+.env
+
+# Android Studio files specific to one computer or phone
+/.idea/deploymentTargetSelector.xml
+/.idea/appInsightsSettings.xml

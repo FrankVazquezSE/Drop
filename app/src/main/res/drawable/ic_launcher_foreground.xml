@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drop's app icon: the lilac drop with the camera hole punched into it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 0.78 keeps the drop inside the part of the icon every phone shows. -->
+    <group
+        android:pivotX="54"
+        android:pivotY="57"
+        android:scaleX="0.78"
+        android:scaleY="0.78">
+        <path
+            android:fillColor="#FFC3B1FF"
+            android:fillType="evenOdd"
+            android:pathData="M54,20 C63,36 82,48 82,66 A28,28 0 1,1 26,66 C26,48 45,36 54,20 Z M46.5,52 A7.5,7.5 0 1,0 61.5,52 A7.5,7.5 0 1,0 46.5,52 Z" />
+        <path
+            android:pathData="M46.5,52 A7.5,7.5 0 1,0 61.5,52 A7.5,7.5 0 1,0 46.5,52 Z"
+            android:strokeWidth="2"
+            android:strokeColor="#FF7F6BD6" />
+        <path
+            android:pathData="M40,74 A16,16 0 0,0 54,84"
+            android:strokeWidth="3.5"
+            android:strokeColor="#8CFFFFFF"
+            android:strokeLineCap="round" />
+    </group>
+</vector>

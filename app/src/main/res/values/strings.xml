@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Drop</string>
+    <string name="drop_accessibility_description">
+        Lets Drop show its notification drop above the status bar, so you can tap it around the camera.
+        Drop doesn\'t read or change anything on your screen.</string>
+</resources>
